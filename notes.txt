@@ -1,0 +1,24 @@
+HTML -> HYPERTEXT MARKUP LANGUAGE...we can create the layout of the webpage
+
+
+HYPERTEXT .. SOME TEXT 
+MARKUP ...TAGS
+LANG 
+
+
+HTML5 -> not the case sensitive 
+html4 -> case sensitive
+
+DOCTYPE -> is going to tell to the browser that we are using html5 document and it will work in all the legacy browser
+
+
+SEO 
+Google ranking 
+
+
+div is the container used to combine the group of elements under one container
+
+
+
+easy for the developer to identify 
+SEO 
